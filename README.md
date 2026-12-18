@@ -55,7 +55,7 @@ grep -n "TODO" index.html
 
 ### Student IDs
 
-Find the Student ID line of the member. Replace `<span class="todo">TODO</span>` with the ID in this format:
+Only the Student ID of Ahmed Wisam is open. Find the Student ID line of the member and replace `<span class="todo">TODO</span>` with the ID in this format:
 
 ```html
 <span class="id">1221301330</span>
@@ -68,24 +68,6 @@ Each member writes their own text of 100 to 150 words. Replace the full `<p clas
 ### Roles of M4, M5 and M6
 
 The roles of Alsaiad Nabil, Ryan Adri and Ahmed Wisam are not final. When the group agrees, replace the `TODO` badge in the Role line.
-
-### Scoring matrix (Stage 6)
-
-Replace each `<span class="todo">TODO</span>` in the matrix with a score from 1 to 5. The last column is the total out of 20. When all members agree on the scores, remove the `TODO` badge from the table caption.
-
-### Close-up Whiteboard screenshots (Stage 8)
-
-1. Save each stage screenshot as `screenshots/wb-stage-1.png` to `screenshots/wb-stage-8.png`.
-2. In `index.html`, find the `<ul class="shots">` list.
-3. Replace the content of each `<li>` element with a linked image:
-
-```html
-<a href="screenshots/wb-stage-1.png"><img src="screenshots/wb-stage-1.png" alt="Whiteboard Stage 1 close-up" loading="lazy"></a>
-```
-
-### QR poster print cost (Stage 6 feasibility)
-
-Replace the `TODO` badge with the real print quote in RM.
 
 ## Rules for edits
 
