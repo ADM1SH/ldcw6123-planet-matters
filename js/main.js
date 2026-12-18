@@ -1,23 +1,7 @@
-// IklimKita: theme toggle, mobile menu, nav highlight, Campus Challenge.
+// IklimKita: mobile menu, nav highlight, Campus Challenge.
 // The alert translator needs no JavaScript: radio inputs and CSS :has() switch the panels.
 (() => {
-  const root = document.documentElement;
   const $ = (sel) => document.querySelector(sel);
-
-  // Theme. The inline script in <head> sets data-theme before first paint.
-  const themeBtn = $('#theme-toggle');
-  const themeMeta = $('meta[name="theme-color"]');
-  const syncTheme = () => {
-    const dark = root.dataset.theme === 'dark';
-    themeBtn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
-    themeMeta.content = dark ? '#0F1718' : '#FAF7F0';
-  };
-  themeBtn.addEventListener('click', () => {
-    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) { /* private mode: theme still switches for this visit */ }
-    syncTheme();
-  });
-  syncTheme();
 
   // Mobile menu
   const menuBtn = $('#menu-toggle');

@@ -12,8 +12,8 @@ This repository holds the LDCW6123 Assignment 1 website of Group 4. The website 
 | Path | Purpose |
 | :--- | :--- |
 | `index.html` | The full report on one page: 8 stages, team, references. |
-| `css/style.css` | All styles. Light and dark themes use the tokens at the top of the file. |
-| `js/main.js` | Theme toggle, mobile menu, section highlight and the Campus Challenge. |
+| `css/style.css` | All styles. The color tokens are at the top of the file. |
+| `js/main.js` | Mobile menu, section highlight and the Campus Challenge. |
 | `404.html` | The "page not found" page for GitHub Pages. |
 | `favicon.svg`, `og.png` | The tab icon and the share image. |
 | `screenshots/` | The Whiteboard screenshots. |
@@ -97,9 +97,9 @@ Replace the `TODO` badge with the real print quote in RM.
 
 ## Content Security Policy
 
-The `<head>` of `index.html` and `404.html` holds a Content Security Policy in a `<meta>` tag. The policy allows only one inline script: the theme script in the `<head>`. The policy identifies that script by its SHA-256 hash.
+The `<head>` of `index.html` and `404.html` holds a Content Security Policy in a `<meta>` tag. The policy allows only one inline script: the script in the `<head>` that adds the `js` class. The policy identifies that script by its SHA-256 hash.
 
-If you change the theme script, update the hash in both files. To get the new hash, run this command in the repository folder:
+If you change that script, update the hash in both files. To get the new hash, run this command in the repository folder:
 
 ```bash
 python3 -c "import re,hashlib,base64;s=re.search(r'<script>(.*?)</script>',open('index.html').read(),re.S).group(1);print('sha256-'+base64.b64encode(hashlib.sha256(s.encode()).digest()).decode())"
