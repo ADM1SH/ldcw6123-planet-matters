@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IklimKita: Know your climate risk. Act together. | LDCW6123 Group 4</title>
+<meta name="description" content="IklimKita is the LDCW6123 Group 4 project report. It proposes a mobile-first web app and WhatsApp channel that turns MetMalaysia and JPS warnings into plain, 4-language guidance for MMU students and their families.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-sh+s0ptufReBmMPSyOgO9TIEJE/EuKA4AFWQZQeblj0='; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="theme-color" content="#FAF7F0">
+<link rel="canonical" href="https://adm1sh.github.io/ldcw6123-planet-matters/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IklimKita: Know your climate risk. Act together.">
+<meta property="og:description" content="LDCW6123 Group 4 project report. Plain, local, 4-language flood and heat guidance for MMU students and their families.">
+<meta property="og:url" content="https://adm1sh.github.io/ldcw6123-planet-matters/">
+<meta property="og:image" content="https://adm1sh.github.io/ldcw6123-planet-matters/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IklimKita. Know your climate risk. Act together. LDCW6123 Group 4 project report.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){var d=document.documentElement,t;d.classList.add('js');try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}d.dataset.theme=t})();</script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="mark-drop" d="M16 2.5c5.8 7.1 10 12.6 10 17.6a10 10 0 0 1-20 0c0-5 4.2-10.5 10-17.6Z"/><path class="mark-line" d="M10.5 19h11M12 23.5h8"/></svg>
+      <span>IklimKita</span>
+    </a>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#stages">Stages</a></li>
+        <li><a href="#stage-4">Findings</a></li>
+        <li><a href="#stage-7">Presence</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#references">References</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="#features">Try the mockups</a>
+    </nav>
+    <div class="header-actions">
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to dark theme">
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+      </button>
+      <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="menu-top" d="M4 7h16"/><path class="menu-mid" d="M4 12h16"/><path class="menu-bot" d="M4 17h16"/></svg>
+        <span class="sr-only">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">LDCW6123 Group 4 · Theme 2: Planet Matters</p>
+      <h1 id="hero-title">Know your climate risk. Act together.</h1>
+      <p class="lede"><strong>IklimKita</strong> is our proposed mobile-first web app and WhatsApp channel. It restates official MetMalaysia and JPS warnings as plain, local guidance in Malay, English, Chinese and Tamil, for MMU students and their families.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#features">Try the app mockups</a>
+        <a class="btn btn-secondary" href="#stages">Read the 8 stages</a>
+      </div>
+      <p class="meta">Online project report · LDCW6123 Fundamentals of Digital Competence for Programmers · Term T2630 · Updated 18/12/2026</p>
+    </div>
+    <aside class="glance" aria-labelledby="glance-title">
+      <h2 id="glance-title" class="glance-title">At a glance</h2>
+      <dl class="glance-list">
+        <div>
+          <dt class="num">RM933.4M</dt>
+          <dd>flood losses in Malaysia in 2024 <span class="cite">(<a href="#ref-dosm-2026b">Department of Statistics Malaysia [DOSM], 2026b</a>)</span></dd>
+        </div>
+        <div>
+          <dt class="num">83.2%</dt>
+          <dd>of 1,420 young people aged 15 to 30 faced a climate disaster in the past year <span class="cite">(<a href="#ref-unicef">UNICEF Malaysia, 2026</a>)</span></dd>
+        </div>
+        <div>
+          <dt class="num">1.44 °C</dt>
+          <dd>warmer in 2025 than the 1850 to 1900 average <span class="cite">(<a href="#ref-wmo">World Meteorological Organization [WMO], 2026</a>)</span></dd>
+        </div>
+        <div>
+          <dt class="num">90.7%</dt>
+          <dd>of rural households had internet in 2025, against 99.0% of urban households <span class="cite">(<a href="#ref-dosm-2026a">DOSM, 2026a</a>)</span></dd>
+        </div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<!-- Report map -->
+<section id="stages" class="section section-alt" aria-labelledby="stages-title">
+  <div class="wrap">
+    <p class="kicker">Report map</p>
+    <h2 id="stages-title">The project journey in 8 stages</h2>
+    <p class="section-intro">Each stage moves our Microsoft Whiteboard brainstorm onto this page. Notes keep the name of the member who wrote them.</p>
+    <ol class="stage-map">
+      <li><a href="#stage-1"><span class="map-num">01</span><span class="map-title">Issue selection</span><span class="map-text">Climate change awareness, chosen from 4 issues.</span></a></li>
+      <li><a href="#stage-2"><span class="map-num">02</span><span class="map-title">Problem identification</span><span class="map-text">From a general draft to a local, evidence-based statement.</span></a></li>
+      <li><a href="#stage-3"><span class="map-num">03</span><span class="map-title">Digital inclusion</span><span class="map-text">Who gets left out, and how our design responds.</span></a></li>
+      <li><a href="#stage-4"><span class="map-num">04</span><span class="map-title">Information and findings</span><span class="map-text">Sourced facts on heat, floods and young people.</span></a></li>
+      <li><a href="#stage-5"><span class="map-num">05</span><span class="map-title">Target audience</span><span class="map-text">Students aged 18 to 25, their families, and 2 personas.</span></a></li>
+      <li><a href="#stage-6"><span class="map-num">06</span><span class="map-title">Technology and solution</span><span class="map-text">IklimKita, 4 features and interactive mockups.</span></a></li>
+      <li><a href="#stage-7"><span class="map-num">07</span><span class="map-title">Digital presence</span><span class="map-text">Platform, sitemap, channels and accessibility.</span></a></li>
+      <li><a href="#stage-8"><span class="map-num">08</span><span class="map-title">Final direction</span><span class="map-text">Summary, Whiteboard link and screenshots.</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Stage 1 -->
+<section id="stage-1" class="section stage" aria-labelledby="stage-1-title">
+  <div class="wrap">
+    <header class="stage-head">
+      <p class="stage-num" aria-hidden="true">01</p>
+      <div>
+        <p class="kicker">Stage 1 of 8 <span class="gauge" aria-hidden="true"></span></p>
+        <h2 id="stage-1-title">Issue selection</h2>
+        <p class="stage-summary">We voted for Theme 2, Planet Matters, and chose climate change awareness from four issues.</p>
+      </div>
+    </header>
+
+    <div class="grid grid-2">
+      <article class="note">
+        <h3>Brainstormed issues</h3>
+        <ol class="issue-list">
+          <li><span>Climate change</span> <span class="tag tag-teal">Selected</span></li>
+          <li>Deforestation</li>
+          <li>Water wastage</li>
+          <li>Plastic pollution</li>
+        </ol>
+        <p>Theme 2, <em>Planet Matters: Building a Sustainable Future</em>, won with 4 votes. Our focus covers rising global temperature, extreme weather and environmental damage.</p>
+        <p class="byline">Whiteboard note by Ahmad Hazim</p>
+      </article>
+      <article class="note">
+        <h3>Why this issue</h3>
+        <ul>
+          <li>It affects people and the environment.</li>
+          <li>It is relevant to university students.</li>
+          <li>It needs more public awareness.</li>
+          <li>A digital platform can spread the information.</li>
+        </ul>
+        <p class="byline">Whiteboard note by Ahmad Hazim</p>
+      </article>
+      <article class="note">
+        <h3>Make it local</h3>
+        <p>Agree with climate change awareness. Focus on local Malaysian flood and heat risks, plus daily habits for students and their families.</p>
+        <p class="byline">Whiteboard note by Adam Bin Anwar</p>
+      </article>
+      <article class="note">
+        <h3>Why it is urgent</h3>
+        <p>Climate change is a global issue. Once environmental damage passes a certain threshold, it may not be reversible. It affects temperature, animals, soil, habitats, crops and extreme weather.</p>
+        <p class="byline">Whiteboard note by Banawair Rian Salem Ahmed</p>
+      </article>
+    </div>
+
+    <figure class="question">
+      <p class="question-label">Main question</p>
+      <blockquote><p>How can digital technology improve climate change awareness among university students?</p></blockquote>
+    </figure>
+  </div>
+</section>
+
+<!-- Stage 2 -->
+<section id="stage-2" class="section section-alt stage" aria-labelledby="stage-2-title">
+  <div class="wrap">
+    <header class="stage-head">
+      <p class="stage-num" aria-hidden="true">02</p>
+      <div>
+        <p class="kicker">Stage 2 of 8 <span class="gauge" aria-hidden="true"></span></p>
+        <h2 id="stage-2-title">Problem identification</h2>
+        <p class="stage-summary">We mapped the problem, its causes and who it hurts. Then we rewrote our problem statement with local evidence.</p>
+      </div>
+    </header>
+
+    <div class="grid grid-3">
+      <article class="note">
+        <h3>Main problem</h3>
+        <ol>
+          <li>Limited climate change awareness</li>
+          <li>Lack of knowledge about greenhouse gases</li>
+          <li>Limited understanding of climate impact</li>
+          <li>Low participation in sustainable activities</li>
+        </ol>
+      </article>
+      <article class="note">
+        <h3>Main causes</h3>
+        <ol>
+          <li>Dependence on fossil fuels</li>
+          <li>Deforestation</li>
+          <li>Vehicle emissions</li>
+          <li>Industrial activities</li>
+          <li>Excessive energy use</li>
+        </ol>
+      </article>
+      <article class="note">
+        <h3>Why it matters</h3>
+        <ol>
+          <li>Increases environmental risks</li>
+          <li>Affects human health</li>
+          <li>Threatens wildlife and ecosystems</li>
+          <li>Affects future generations</li>
+        </ol>
+      </article>
+    </div>
+    <p class="byline byline-block">Whiteboard notes by Ahmad Hazim</p>
+
+    <h3 class="sub-head">How our problem statement changed</h3>
+    <div class="compare">
+      <figure class="statement statement-draft">
+        <figcaption><span class="tag">v1 · First draft</span> Ahmad Hazim</figcaption>
+        <blockquote><p>University students may lack accessible information and practical knowledge about climate change and sustainable living.</p></blockquote>
+      </figure>
+      <figure class="statement statement-final">
+        <figcaption><span class="tag tag-teal">v2 · Final</span> Adam Bin Anwar</figcaption>
+        <blockquote><p>Young Malaysians live with floods (Malaysia lost RM933.4 million in 2024 and RM636.9 million in 2025) but lack plain, local guidance that links climate change to practical action.</p></blockquote>
+        <p class="cite">Figures: <a href="#ref-dosm-2026b">DOSM, 2026b</a></p>
+      </figure>
+    </div>
+    <dl class="changes">
+      <div><dt>Evidence</dt><dd>v2 adds official flood loss figures, so the problem is measurable.</dd></div>
+      <div><dt>Place</dt><dd>v2 moves from climate change in general to floods that Malaysians face every year.</dd></div>
+      <div><dt>Who is affected</dt><dd>v2 widens the group from university students to young Malaysians and the families they live with.</dd></div>
+      <div><dt>Gap</dt><dd>v2 names the missing piece, plain local guidance that leads to action, which a digital tool can supply.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- Stage 3 -->
+<section id="stage-3" class="section stage" aria-labelledby="stage-3-title">
+  <div class="wrap">
+    <header class="stage-head">
+      <p class="stage-num" aria-hidden="true">03</p>
+      <div>
+        <p class="kicker">Stage 3 of 8 <span class="gauge" aria-hidden="true"></span></p>
+        <h2 id="stage-3-title">Digital inclusion and exclusion</h2>
+        <p class="stage-summary">A climate website helps only the people who can reach and read it. We listed who is in, who is out, and what we change in the design.</p>
+      </div>
+    </header>
+
+    <div class="grid grid-2">
+      <article class="note">
+        <h3>Included</h3>
+        <ul>
+          <li>University students with internet access</li>
+          <li>Students who use smartphones</li>
+          <li>Students with basic digital skills</li>
+          <li>Students who prefer online learning</li>
+        </ul>
+      </article>
+      <article class="note note-warn">
+        <h3>Excluded</h3>
+        <ul>
+          <li>Students with limited internet access</li>
+          <li>Students without suitable devices</li>
+          <li>Students with limited digital skills</li>
+          <li>Students with visual impairments</li>
+          <li>Students who face language barriers</li>
+        </ul>
+      </article>
+    </div>
+    <p class="byline byline-block">Whiteboard notes by Ahmed Wisam and Ahmad Hazim</p>
+
+    <div class="grid grid-split">
+      <figure class="card divide">
+        <figcaption>
+          <h3>The urban and rural gap</h3>
+          <p>Household internet access in Malaysia, 2025</p>
+        </figcaption>
+        <div class="hbar" role="img" aria-label="Urban households 99.0 percent, rural households 90.7 percent">
+          <div class="hbar-row"><span class="hbar-label">Urban</span><span class="hbar-track"><span class="hbar-fill w-990"></span></span><span class="hbar-value">99.0%</span></div>
+          <div class="hbar-row"><span class="hbar-label">Rural</span><span class="hbar-track"><span class="hbar-fill hbar-fill-alt w-907"></span></span><span class="hbar-value">90.7%</span></div>
+        </div>
+        <p>About 1 in 11 rural households has no internet at home. A low-data static site plus 1-tap WhatsApp sharing helps close this gap for rural families.</p>
+        <p class="cite">Data: <a href="#ref-dosm-2026a">DOSM, 2026a</a> · Note by Adam Bin Anwar</p>
+      </figure>
+      <article class="note">
+        <h3>Digital divide barriers</h3>
+        <ul>
+          <li>Unequal access to technology</li>
+          <li>Limited internet connectivity</li>
+          <li>Different levels of digital literacy</li>
+          <li>Accessibility challenges</li>
+        </ul>
+        <p class="byline">Whiteboard note by Ahmed Wisam and Ahmad Hazim</p>
+      </article>
+    </div>
+
+    <h3 class="sub-head">From barrier to design response</h3>
+    <div class="table-wrap">
+      <table class="stack-table">
+        <caption class="sr-only">Each barrier, who it affects, and how IklimKita responds</caption>
+        <thead><tr><th scope="col">Barrier</th><th scope="col">Who it affects</th><th scope="col">Our design response</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Limited connectivity</th><td data-label="Who it affects">Rural families, students off campus</td><td data-label="Our design response">Text-first static pages with a small page weight, and summaries that travel as WhatsApp text.</td></tr>
+          <tr><th scope="row">No suitable device</th><td data-label="Who it affects">People with basic or older smartphones</td><td data-label="Our design response">Works in any browser. No app install and no login.</td></tr>
+          <tr><th scope="row">Low digital skills</th><td data-label="Who it affects">Older parents, first-time users</td><td data-label="Our design response">Simple navigation, short blocks and plain words.</td></tr>
+          <tr><th scope="row">Visual impairment</th><td data-label="Who it affects">Students with low vision or who use screen readers</td><td data-label="Our design response">16px or larger text, 4.5:1 contrast, alt text, real headings and keyboard access.</td></tr>
+          <tr><th scope="row">Language barriers</th><td data-label="Who it affects">Families who read Malay, Chinese or Tamil first</td><td data-label="Our design response">Alerts restated in 4 languages, with voice-note summaries.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="byline byline-block">Proposed solutions on the Whiteboard (Ahmed Wisam and Ahmad Hazim): a mobile-friendly website, simple navigation, readable fonts and colours, short and simple explanations, and accessible images.</p>
+  </div>
+</section>
+
+<!-- Stage 4 -->
+<section id="stage-4" class="section section-alt stage" aria-labelledby="stage-4-title">
+  <div class="wrap">
+    <header class="stage-head">
+      <p class="stage-num" aria-hidden="true">04</p>
+      <div>
+        <p class="kicker">Stage 4 of 8 <span class="gauge" aria-hidden="true"></span></p>
+        <h2 id="stage-4-title">Information and findings</h2>
+        <p class="stage-summary">Every figure in this section links to its source in the reference list.</p>
+      </div>
+    </header>
+
+    <h3 class="sub-head">The planet is measurably warmer</h3>
+    <div class="grid grid-3">
+      <div class="stat">
+        <p class="num">1.44 °C</p>
+        <p>2025 global average surface temperature above the 1850 to 1900 average. Some datasets ranked 2025 second warmest in the 176-year record.</p>
+        <p class="cite"><a href="#ref-wmo">WMO, 2026</a></p>
+      </div>
+      <div class="stat">
+        <p class="num">11 of 11</p>
+        <p>The years 2015 to 2025 are the 11 warmest on record, and ocean heating continues.</p>
+        <p class="cite"><a href="#ref-wmo">WMO, 2026</a></p>
+      </div>
+      <div class="stat">
+        <p class="num">1.1 °C</p>
+        <p>Global surface temperature in 2011 to 2020 above 1850 to 1900, caused by human activities.</p>
+        <p class="cite"><a href="#ref-ipcc">Intergovernmental Panel on Climate Change [IPCC], 2023</a></p>
+      </div>
+    </div>
+
+    <h3 class="sub-head">Floods cost Malaysia every year</h3>
+    <div class="grid grid-split">
+      <figure class="card chart-card">
+        <figcaption>
+          <h4 id="chart-title">Flood losses in Malaysia (RM)</h4>
+          <p id="chart-desc">2021 losses reached RM6.1 billion. Losses were RM933.4 million in 2024 and RM636.9 million in 2025. 2022 and 2023 are not plotted because they are not in our verified sources.</p>
+        </figcaption>
+        <svg class="chart" viewBox="0 0 320 206" role="img" aria-labelledby="chart-title chart-desc">
+          <g class="chart-grid">
+            <line x1="0.5" y1="20" x2="0.5" y2="180"/>
+            <line x1="97.7" y1="20" x2="97.7" y2="180"/>
+            <line x1="194.9" y1="20" x2="194.9" y2="180"/>
+            <line x1="292.1" y1="20" x2="292.1" y2="180"/>
+          </g>
+          <g class="chart-row">
+            <text x="0" y="14"><tspan class="t-strong">2021</tspan> · RM6.1 billion</text>
+            <path class="bar" d="M0 22h292.6a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H0Z"/>
+          </g>
+          <g class="chart-row">
+            <text x="0" y="66" class="t-muted">2022 and 2023: not plotted</text>
+          </g>
+          <g class="chart-row">
+            <text x="0" y="98"><tspan class="t-strong">2024</tspan> · RM933.4 million</text>
+            <path class="bar" d="M0 106h41.4a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H0Z"/>
+          </g>
+          <g class="chart-row">
+            <text x="0" y="146"><tspan class="t-strong">2025</tspan> · RM636.9 million</text>
+            <path class="bar" d="M0 154h27a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H0Z"/>
+          </g>
+          <g class="chart-axis">
+            <text x="0" y="200">RM0</text>
+            <text x="97.7" y="200" text-anchor="middle">RM2B</text>
+            <text x="194.9" y="200" text-anchor="middle">RM4B</text>
+            <text x="292.1" y="200" text-anchor="middle">RM6B</text>
+          </g>
+        </svg>
+        <details class="data-table">
+          <summary>Show the data as a table</summary>
+          <table>
+            <thead><tr><th scope="col">Year</th><th scope="col">Flood losses</th><th scope="col">Source</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">2021</th><td class="tnum">RM6.1 billion</td><td><a href="#ref-dosm-2022">DOSM, 2022</a></td></tr>
+              <tr><th scope="row">2024</th><td class="tnum">RM933.4 million</td><td><a href="#ref-dosm-2026b">DOSM, 2026b</a></td></tr>
+              <tr><th scope="row">2025</th><td class="tnum">RM636.9 million</td><td><a href="#ref-dosm-2026b">DOSM, 2026b</a></td></tr>
+            </tbody>
+          </table>
+        </details>
+        <p class="cite">Sources: <a href="#ref-dosm-2022">DOSM, 2022</a>; <a href="#ref-dosm-2026b">DOSM, 2026b</a></p>
+      </figure>
+      <div class="stack">
+        <div class="stat">
+          <p class="num">809 → 1,345</p>
+          <p>Flood incidents in Malaysia rose from 2023 to 2024, an increase of 66.25% in one year.</p>
+          <p class="cite"><a href="#ref-dosm-2025">DOSM, 2025</a></p>
+        </div>
+        <div class="stat">
+          <p class="num">All states</p>
+          <p>Every state in Malaysia had floods in 2025.</p>
+          <p class="cite"><a href="#ref-dosm-2026b">DOSM, 2026b</a></p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-head">Young Malaysians feel it, but lack support</h3>
+    <div class="grid grid-3">
+      <div class="stat">
+        <p class="num">83.2%</p>
+        <p>faced at least one climate disaster in the past year.</p>
+      </div>
+      <div class="stat">
+        <p class="num">94.3%</p>
+        <p>are worried about climate change.</p>
+      </div>
+      <div class="stat">
+        <p class="num">Over half</p>
+        <p>lacked preparedness or recovery services.</p>
+      </div>
+    </div>
+    <p class="cite cite-block">Survey of 1,420 young people aged 15 to 30: <a href="#ref-unicef">UNICEF Malaysia, 2026</a> · Note by Adam Bin Anwar</p>
+
+    <div class="grid grid-2 top-gap">
+      <article class="card">
+        <h3>The gap in official tools</h3>
+        <p>Official apps already exist: myCuaca from MetMalaysia and MyPublicInfoBanjir for flood information. Both have low user ratings in the app store. IklimKita does not replace them. It restates their warnings in plain words and links back to the original.</p>
+        <p class="cite"><a href="#ref-met-app">Jabatan Meteorologi Malaysia, n.d.</a>; <a href="#ref-jdn-app">Jabatan Digital Negara, n.d.</a></p>
+      </article>
+      <article class="card">
+        <h3>National and global fit</h3>
+        <p>Malaysia's NDC 3.0 (October 2025) commits to peak emissions between 2029 and 2034, cut 15 to 30 MtCO2e by 2035 and aim for net zero by 2050. It also stresses early warning systems. Our project supports UN SDG 13, Target 13.3: climate education and awareness.</p>
+        <p class="cite"><a href="#ref-undp">United Nations Development Programme [UNDP], n.d.</a>; <a href="#ref-un-sdg">United Nations Department of Economic and Social Affairs [UN DESA], n.d.</a></p>
+      </article>
+    </div>
+
+    <h3 class="sub-head">Whiteboard research notes</h3>
+    <div class="grid grid-3">
+      <article class="note">
+        <h4>Research findings</h4>
+        <ul>
+          <li>Human activities cause global warming.</li>
+          <li>Greenhouse gases trap heat in the atmosphere.</li>
+          <li>Climate change increases risks: heat, rainfall changes and rising sea levels.</li>
+        </ul>
+        <p class="byline">Ahmed Wisam and Ahmad Hazim</p>
+      </article>
+      <article class="note">
+        <h4>Greenhouse gases</h4>
+        <ul>
+          <li>Carbon dioxide (CO<sub>2</sub>)</li>
+          <li>Methane (CH<sub>4</sub>)</li>
+          <li>Nitrous oxide (N<sub>2</sub>O)</li>
+          <li>Fluorinated gases</li>
+        </ul>
+        <p class="byline">Ahmed Wisam and Ahmad Hazim</p>
+      </article>
+      <article class="note">
+        <h4>Climate change in Malaysia</h4>
+        <ul>
+          <li>Rising temperature concerns</li>
+          <li>Heavy rainfall and flood risks</li>
+          <li>Drought and water challenges</li>
+          <li>Impacts on communities and agriculture</li>
+        </ul>
+        <p class="byline">Ahmed Wisam and Ahmad Hazim</p>
+      </article>
+    </div>
+    <figure class="quote-note">
+      <blockquote>
+        <p><strong>Change in numbers.</strong> The warmest past five years in the 176-year observational record. Greenhouse gases at their highest in 800,000 years. Upper-ocean heat rising at more than twice the rate of 50 years ago. Flood incidents in Malaysia up 66.25% in one year.</p>
+      </blockquote>
+      <figcaption>Whiteboard note by Alsaiad Nabil, quoted as written. The findings above with links are the figures this report relies on.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Stage 5 -->
+<section id="stage-5" class="section stage" aria-labelledby="stage-5-title">
+  <div class="wrap">
+    <header class="stage-head">
+      <p class="stage-num" aria-hidden="true">05</p>
+      <div>
+        <p class="kicker">Stage 5 of 8 <span class="gauge" aria-hidden="true"></span></p>
+        <h2 id="stage-5-title">Target audience</h2>
+        <p class="stage-summary">We design for students aged 18 to 25 first, and for the families who receive what they share.</p>
+      </div>
+    </header>
+
+    <div class="grid grid-4">
+      <article class="note">
+        <h3>Primary audience</h3>
+        <ul><li>University students</li><li>Young adults</li><li>Students aged 18 to 25</li></ul>
+      </article>
+      <article class="note">
+        <h3>Secondary audience</h3>
+        <ul><li>Lecturers</li><li>University management</li><li>Environmental organisations</li><li>Youth communities</li><li>Families in rural and flood-prone areas</li></ul>
+      </article>
+      <article class="note">
+        <h3>Needs</h3>
+        <ul><li>Easy-to-understand information</li><li>Interesting, interactive content</li><li>Real-life examples</li><li>Practical environmental tips</li><li>Accessible learning materials</li></ul>
+      </article>
+      <article class="note">
+        <h3>Challenges</h3>
+        <ul><li>Lack of awareness</li><li>Limited environmental knowledge</li><li>Difficult scientific information</li><li>Low interest in environmental topics</li></ul>
+      </article>
+    </div>
+    <p class="byline byline-block">Whiteboard notes by Ryan Adri</p>
+
+    <h3 class="sub-head">Personas</h3>
+    <div class="grid grid-2">
+      <article class="persona" aria-labelledby="persona-aina">
+        <div class="persona-head">
+          <span class="avatar" aria-hidden="true">A</span>
+          <div>
+            <h4 id="persona-aina">Aina, 20</h4>
+            <p class="persona-role">MMU undergraduate, lives on campus</p>
+          </div>
+        </div>
+        <dl class="persona-facts">
+          <div><dt>Device</dt><dd>Smartphone on campus Wi-Fi</dd></div>
+          <div><dt>Wants</dt><dd>Quick local explainers between classes, and campus challenges she can do with friends</dd></div>
+          <div><dt>Struggles with</dt><dd>Long scientific articles. Climate change feels far away.</dd></div>
+          <div><dt>IklimKita gives her</dt><dd>60-second explainers, the 30-day Campus Challenge, and a 1-tap way to warn her family</dd></div>
+        </dl>
+      </article>
+      <article class="persona" aria-labelledby="persona-rahman">
+        <div class="persona-head">
+          <span class="avatar avatar-alt" aria-hidden="true">R</span>
+          <div>
+            <h4 id="persona-rahman">Encik Rahman, 52</h4>
+            <p class="persona-role">Parent in flood-prone Pahang</p>
+          </div>
+        </div>
+        <dl class="persona-facts">
+          <div><dt>Device</dt><dd>Basic smartphone, small prepaid data plan, WhatsApp every day</dd></div>
+          <div><dt>Wants</dt><dd>To know what a warning means for his area and what to do next</dd></div>
+          <div><dt>Struggles with</dt><dd>Technical alert wording, and apps or videos that use up his data</dd></div>
+          <div><dt>IklimKita gives him</dt><dd>A translated alert and a family flood checklist, as WhatsApp text or a voice note</dd></div>
+        </dl>
+      </article>
+    </div>
+    <p class="byline byline-block">Personas by Adam Bin Anwar. They are illustrative composites from our Stage 5 discussion, not real people.</p>
+  </div>
+</section>
+
+<!-- Stage 6 -->
+<section id="stage-6" class="section section-alt stage" aria-labelledby="stage-6-title">
+  <div class="wrap">
+    <header class="stage-head">
+      <p class="stage-num" aria-hidden="true">06</p>
+      <div>
+        <p class="kicker">Stage 6 of 8 <span class="gauge" aria-hidden="true"></span></p>
+        <h2 id="stage-6-title">Technology and solution</h2>
+        <p class="stage-summary">We compared eleven technology ideas and selected IklimKita: a mobile-first web app and WhatsApp channel.</p>
+      </div>
+    </header>
+
+    <h3 class="sub-head">Ideas we considered</h3>
+    <div class="grid grid-2">
+      <article class="note">
+        <h4>Clean technology proposals</h4>
+        <ul>
+          <li>Push for renewable energy</li>
+          <li>Lithium-ion grid storage that keeps power grids stable when solar and wind output changes</li>
+          <li>Low-carbon building materials</li>
+          <li>Green hydrogen for heavy industry, shipping and aviation</li>
+          <li>Faster adoption of electric vehicles</li>
+          <li>Precision agriculture: drones, soil sensors and data to cut water and fertiliser use</li>
+        </ul>
+        <p class="byline">Whiteboard note by Banawair Rian Salem Ahmed</p>
+      </article>
+      <article class="note">
+        <h4>Digital technology options</h4>
+        <ul>
+          <li><strong>Web application</strong> <span class="tag tag-teal">Chosen</span></li>
+          <li>Mobile application</li>
+          <li>Social media campaign</li>
+          <li>Online quizzes</li>
+          <li>Carbon footprint calculator</li>
+        </ul>
+        <p class="byline">Whiteboard note by Ahmad Hazim</p>
+      </article>
+    </div>
+
+    <h3 class="sub-head">Scoring matrix</h3>
+    <div class="table-wrap table-scroll" tabindex="0" role="region" aria-labelledby="matrix-caption">
+      <table class="matrix">
+        <caption id="matrix-caption">Each idea scored from 1 (low) to 5 (high) on four criteria. <span class="todo">TODO</span> Final group scores to be confirmed by all members.</caption>
+        <thead>
+          <tr><th scope="col">Idea</th><th scope="col">Impact</th><th scope="col">Feasibility</th><th scope="col">Inclusion</th><th scope="col">Low cost</th><th scope="col">Total /20</th></tr>
+        </thead>
+        <tbody>
+          <tr class="row-chosen"><th scope="row">IklimKita web app and WhatsApp channel <span class="tag tag-teal">Selected</span></th><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td></tr>
+          <tr><th scope="row">Mobile application</th><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td></tr>
+          <tr><th scope="row">Social media campaign</th><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td></tr>
+          <tr><th scope="row">Online quizzes</th><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td></tr>
+          <tr><th scope="row">Carbon footprint calculator</th><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td></tr>
+          <tr><th scope="row">Clean technology (renewables, grid storage, EVs)</th><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td><td><span class="todo">TODO</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="section-intro">Why IklimKita: it runs in any browser on a weak signal, needs no install or login, reaches families through WhatsApp, and a student team can build it at almost no cost. The clean technology ideas have high impact but need funding and engineering beyond a student project.</p>
+
+    <div class="solution">
+      <div class="solution-copy">
+        <p class="kicker">Selected solution · Adam Bin Anwar and Ahmad Hazim</p>
+        <h3 class="solution-title">IklimKita</h3>
+        <p class="lede">A mobile-first web app and WhatsApp channel. <em>Iklim</em> means climate and <em>kita</em> means all of us.</p>
+        <ul>
+          <li>Improve climate awareness</li>
+          <li>Make official alerts easier to understand</li>
+          <li>Promote multilingual accessibility</li>
+          <li>Encourage sustainable lifestyles</li>
+          <li>Improve communication with families</li>
+        </ul>
+        <p class="byline">Expected benefits, whiteboard note by Ahmad Hazim</p>
+      </div>
+      <ol class="steps" aria-label="How IklimKita works">
+        <li><span class="step-name">Learn</span> Students watch 60-second local climate explainers.</li>
+        <li><span class="step-name">Understand</span> Students read simplified, translated MetMalaysia and JPS alerts.</li>
+        <li><span class="step-name">Take action</span> Students join the 30-day Campus Challenge.</li>
+        <li><span class="step-name">Share</span> Students share alerts and tips with their families on WhatsApp.</li>
+      </ol>
+    </div>
+
+    <h3 id="features" class="sub-head">Four key features, with working mockups</h3>
+    <p class="section-intro">The mockups below use sample content. They show how IklimKita would look and behave on a phone.</p>
+
+    <!-- Feature 1 -->
+    <div class="feature">
+      <div class="feature-copy">
+        <p class="feature-num">Feature 1</p>
+        <h4>Local climate explainers</h4>
+        <p>60-second cards and captioned short videos on local floods and heat. Each card ends with one small action.</p>
+        <p class="hint">Scroll or swipe the cards sideways.</p>
+      </div>
+      <div class="phone" aria-label="Explainer mockup">
+        <div class="screen">
+          <p class="app-bar"><span>IklimKita</span><span>Learn</span></p>
+          <div class="cards-scroll" tabindex="0" role="region" aria-label="Explainer cards, scroll sideways">
+            <article class="ex-card">
+              <p class="ex-meta">1 of 3 · 60 sec</p>
+              <h5>Warmer air, heavier rain</h5>
+              <p>A warmer atmosphere holds more water vapour. More rain can fall in a short time, and rivers rise faster.</p>
+              <p class="ex-src">Source: IPCC, 2023</p>
+            </article>
+            <article class="ex-card">
+              <p class="ex-meta">2 of 3 · 60 sec</p>
+              <h5>Floods reached every state</h5>
+              <p>In 2025, every state in Malaysia had floods. Losses reached RM636.9 million.</p>
+              <p class="ex-src">Source: DOSM, 2026b</p>
+            </article>
+            <article class="ex-card ex-card-action">
+              <p class="ex-meta">3 of 3 · Your move</p>
+              <h5>Find your PPS</h5>
+              <p>Find the nearest temporary evacuation centre (PPS) to your family home. Share its location in your family group today.</p>
+              <p class="ex-src">Sample content</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature 2 -->
+    <div class="feature feature-flip">
+      <div class="feature-copy">
+        <p class="feature-num">Feature 2</p>
+        <h4>MetMalaysia and JPS alert translator</h4>
+        <p>Restates official warnings in plain Malay, English, Chinese and Tamil, with a family flood checklist and a link back to the original alert.</p>
+        <p class="hint">Pick a language in the mockup.</p>
+        <p class="byline">Translator plan, whiteboard note by Ahmad Hazim</p>
+      </div>
+      <div class="phone" aria-label="Alert translator mockup">
+        <div class="screen">
+          <p class="app-bar"><span>IklimKita</span><span>Alerts</span></p>
+          <fieldset class="lang-switch">
+            <legend class="sr-only">Alert language</legend>
+            <input type="radio" name="tr-lang" id="tr-ms" value="ms"><label for="tr-ms" lang="ms">BM</label>
+            <input type="radio" name="tr-lang" id="tr-en" value="en" checked><label for="tr-en">EN</label>
+            <input type="radio" name="tr-lang" id="tr-zh" value="zh"><label for="tr-zh" lang="zh-Hans">中文</label>
+            <input type="radio" name="tr-lang" id="tr-ta" value="ta"><label for="tr-ta" lang="ta">தமிழ்</label>
+          </fieldset>
+          <p class="sample-flag">Fictional sample. Not a real warning.</p>
+
+          <div class="tr-panel" data-lang="ms" lang="ms">
+            <p class="level"><span class="level-dot" aria-hidden="true"></span>Tahap 2 daripada 3 (Buruk)</p>
+            <h5>Hujan lebat berterusan: Kuantan, Pekan, Maran</h5>
+            <p>Hujan lebat dijangka berterusan hingga 20/12/2026. Paras air sungai boleh naik dengan cepat. Bersedia untuk berpindah jika air terus naik.</p>
+            <p class="todo-head">Apa perlu dibuat sekarang</p>
+            <ul class="checklist">
+              <li>Cas telefon dan power bank anda.</li>
+              <li>Simpan IC, dokumen dan ubat dalam beg kalis air.</li>
+              <li>Semak jalan ke pusat pemindahan sementara (PPS) terdekat.</li>
+            </ul>
+          </div>
+          <div class="tr-panel" data-lang="en" lang="en">
+            <p class="level"><span class="level-dot" aria-hidden="true"></span>Level 2 of 3 (Buruk)</p>
+            <h5>Continuous heavy rain: Kuantan, Pekan, Maran</h5>
+            <p>Heavy rain is expected to continue until 20/12/2026. Rivers can rise fast. Get ready to move if the water keeps rising.</p>
+            <p class="todo-head">What to do now</p>
+            <ul class="checklist">
+              <li>Charge your phone and power bank.</li>
+              <li>Put your IC, documents and medicine in a waterproof bag.</li>
+              <li>Check the way to your nearest evacuation centre (PPS).</li>
+            </ul>
+          </div>
+          <div class="tr-panel" data-lang="zh" lang="zh-Hans">
+            <p class="level"><span class="level-dot" aria-hidden="true"></span>第 2 级（共 3 级）：Buruk</p>
+            <h5>持续大雨：关丹、北根、马兰</h5>
+            <p>预计大雨将持续至 20/12/2026。河水可能迅速上涨。如果水位持续上升，请准备撤离。</p>
+            <p class="todo-head">现在要做的事</p>
+            <ul class="checklist">
+              <li>为手机和充电宝充电。</li>
+              <li>把身份证、文件和药物放进防水袋。</li>
+              <li>确认前往最近临时疏散中心（PPS）的路线。</li>
+            </ul>
+            <p class="draft-flag" lang="en">Draft translation. Needs native-speaker review.</p>
+          </div>
+          <div class="tr-panel" data-lang="ta" lang="ta">
+            <p class="level"><span class="level-dot" aria-hidden="true"></span>நிலை 2 / 3 (Buruk)</p>
+            <h5>தொடர் கனமழை: குவாந்தான், பெக்கான், மாரான்</h5>
+            <p>20/12/2026 வரை கனமழை தொடரும் என எதிர்பார்க்கப்படுகிறது. ஆற்று நீர்மட்டம் வேகமாக உயரலாம். நீர் தொடர்ந்து உயர்ந்தால் இடம் பெயரத் தயாராக இருங்கள்.</p>
+            <p class="todo-head">இப்போது செய்ய வேண்டியவை</p>
+            <ul class="checklist">
+              <li>கைபேசியையும் பவர் பேங்கையும் சார்ஜ் செய்யுங்கள்.</li>
+              <li>அடையாள அட்டை, ஆவணங்கள், மருந்துகளை நீர்புகா பையில் வையுங்கள்.</li>
+              <li>அருகிலுள்ள தற்காலிக வெளியேற்ற மையத்திற்கு (PPS) செல்லும் வழியைச் சரிபாருங்கள்.</li>
+            </ul>
+            <p class="draft-flag" lang="en">Draft translation. Needs native-speaker review.</p>
+          </div>
+
+          <details class="original">
+            <summary>Original alert (BM)</summary>
+            <p lang="ms">AMARAN HUJAN BERTERUSAN (TAHAP BURUK): Pahang (Kuantan, Pekan, Maran). Dijangka berterusan hingga 20/12/2026.</p>
+            <p>A real alert would link to the official source at <a href="https://www.met.gov.my/" target="_blank" rel="noopener">met.gov.my</a>.</p>
+          </details>
+          <a class="btn btn-primary btn-block" href="#feature-share">Share to family</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature 3 -->
+    <div class="feature">
+      <div class="feature-copy">
+        <p class="feature-num">Feature 3</p>
+        <h4>Campus Climate Challenge</h4>
+        <p>30 days of small daily habits, such as refilling a bottle, switching off, and taking the bus. Streaks keep students coming back. Progress stays on this device only.</p>
+        <p class="hint">Tick a day to try it.</p>
+      </div>
+      <div class="phone" aria-label="Campus Challenge mockup">
+        <div class="screen">
+          <p class="app-bar"><span>IklimKita</span><span>Challenge</span></p>
+          <div class="challenge">
+            <div class="ch-stats">
+              <p><span class="num" id="ch-done">0</span> of 30 days</p>
+              <p>Streak <span class="num" id="ch-streak">0</span></p>
+            </div>
+            <div class="ch-progress" aria-hidden="true"><span id="ch-bar"></span></div>
+            <fieldset class="ch-days">
+              <legend class="sr-only">30-day Campus Climate Challenge: mark each day you complete</legend>
+              <ol>
+                <li><input type="checkbox" id="day-1"><label for="day-1">1<span class="sr-only">: Refill your water bottle</span></label></li>
+                <li><input type="checkbox" id="day-2"><label for="day-2">2<span class="sr-only">: Switch off lights and fans</span></label></li>
+                <li><input type="checkbox" id="day-3"><label for="day-3">3<span class="sr-only">: Take the bus or walk</span></label></li>
+                <li><input type="checkbox" id="day-4"><label for="day-4">4<span class="sr-only">: Bring your own food container</span></label></li>
+                <li><input type="checkbox" id="day-5"><label for="day-5">5<span class="sr-only">: Share one explainer with family</span></label></li>
+                <li><input type="checkbox" id="day-6"><label for="day-6">6<span class="sr-only">: Refill your water bottle</span></label></li>
+                <li><input type="checkbox" id="day-7"><label for="day-7">7<span class="sr-only">: Switch off lights and fans</span></label></li>
+                <li><input type="checkbox" id="day-8"><label for="day-8">8<span class="sr-only">: Take the bus or walk</span></label></li>
+                <li><input type="checkbox" id="day-9"><label for="day-9">9<span class="sr-only">: Bring your own food container</span></label></li>
+                <li><input type="checkbox" id="day-10"><label for="day-10">10<span class="sr-only">: Share one explainer with family</span></label></li>
+                <li><input type="checkbox" id="day-11"><label for="day-11">11<span class="sr-only">: Refill your water bottle</span></label></li>
+                <li><input type="checkbox" id="day-12"><label for="day-12">12<span class="sr-only">: Switch off lights and fans</span></label></li>
+                <li><input type="checkbox" id="day-13"><label for="day-13">13<span class="sr-only">: Take the bus or walk</span></label></li>
+                <li><input type="checkbox" id="day-14"><label for="day-14">14<span class="sr-only">: Bring your own food container</span></label></li>
+                <li><input type="checkbox" id="day-15"><label for="day-15">15<span class="sr-only">: Share one explainer with family</span></label></li>
+                <li><input type="checkbox" id="day-16"><label for="day-16">16<span class="sr-only">: Refill your water bottle</span></label></li>
+                <li><input type="checkbox" id="day-17"><label for="day-17">17<span class="sr-only">: Switch off lights and fans</span></label></li>
+                <li><input type="checkbox" id="day-18"><label for="day-18">18<span class="sr-only">: Take the bus or walk</span></label></li>
+                <li><input type="checkbox" id="day-19"><label for="day-19">19<span class="sr-only">: Bring your own food container</span></label></li>
+                <li><input type="checkbox" id="day-20"><label for="day-20">20<span class="sr-only">: Share one explainer with family</span></label></li>
+                <li><input type="checkbox" id="day-21"><label for="day-21">21<span class="sr-only">: Refill your water bottle</span></label></li>
+                <li><input type="checkbox" id="day-22"><label for="day-22">22<span class="sr-only">: Switch off lights and fans</span></label></li>
+                <li><input type="checkbox" id="day-23"><label for="day-23">23<span class="sr-only">: Take the bus or walk</span></label></li>
+                <li><input type="checkbox" id="day-24"><label for="day-24">24<span class="sr-only">: Bring your own food container</span></label></li>
+                <li><input type="checkbox" id="day-25"><label for="day-25">25<span class="sr-only">: Share one explainer with family</span></label></li>
+                <li><input type="checkbox" id="day-26"><label for="day-26">26<span class="sr-only">: Refill your water bottle</span></label></li>
+                <li><input type="checkbox" id="day-27"><label for="day-27">27<span class="sr-only">: Switch off lights and fans</span></label></li>
+                <li><input type="checkbox" id="day-28"><label for="day-28">28<span class="sr-only">: Take the bus or walk</span></label></li>
+                <li><input type="checkbox" id="day-29"><label for="day-29">29<span class="sr-only">: Bring your own food container</span></label></li>
+                <li><input type="checkbox" id="day-30"><label for="day-30">30<span class="sr-only">: Share one explainer with family</span></label></li>
+              </ol>
+            </fieldset>
+            <p class="ch-next" id="ch-next">Day 1: Refill your water bottle</p>
+            <p class="ch-status" id="ch-status" role="status"></p>
+            <button class="btn btn-secondary btn-small" type="button" id="ch-reset">Reset progress</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature 4 -->
+    <div class="feature feature-flip" id="feature-share">
+      <div class="feature-copy">
+        <p class="feature-num">Feature 4</p>
+        <h4>Share to family</h4>
+        <p>A 1-tap WhatsApp text or voice-note summary for relatives with basic phones or little data. The preview follows the language you picked in the alert translator.</p>
+        <a class="btn btn-secondary" href="https://wa.me/?text=IklimKita%3A%20Know%20your%20climate%20risk.%20Act%20together.%20https%3A%2F%2Fadm1sh.github.io%2Fldcw6123-planet-matters%2F" target="_blank" rel="noopener">Share this report on WhatsApp</a>
+        <p class="hint">This button shares the report link only, never a sample alert.</p>
+      </div>
+      <div class="phone" aria-label="Family chat share mockup">
+        <div class="screen screen-chat">
+          <p class="app-bar app-bar-chat"><span>Family group</span><span>5 members</span></p>
+          <div class="chat">
+            <p class="chat-day">Today</p>
+            <div class="bubble" data-lang="ms" lang="ms"><p><strong>Amaran (sampel):</strong> Hujan lebat di Kuantan, Pekan dan Maran hingga 20/12/2026. Cas telefon, simpan IC dan ubat dalam beg kalis air.</p><p class="bubble-meta">via IklimKita</p></div>
+            <div class="bubble" data-lang="en" lang="en"><p><strong>Alert (sample):</strong> Heavy rain in Kuantan, Pekan and Maran until 20/12/2026. Charge phones, put IC and medicine in a waterproof bag.</p><p class="bubble-meta">via IklimKita</p></div>
+            <div class="bubble" data-lang="zh" lang="zh-Hans"><p><strong>警报（示例）：</strong>关丹、北根和马兰将下大雨至 20/12/2026。请为手机充电，把身份证和药物放进防水袋。</p><p class="bubble-meta" lang="en">via IklimKita</p></div>
+            <div class="bubble" data-lang="ta" lang="ta"><p><strong>எச்சரிக்கை (மாதிரி):</strong> குவாந்தான், பெக்கான், மாரானில் 20/12/2026 வரை கனமழை. கைபேசியை சார்ஜ் செய்து, அடையாள அட்டை, மருந்துகளை நீர்புகா பையில் வையுங்கள்.</p><p class="bubble-meta" lang="en">via IklimKita</p></div>
+            <div class="bubble bubble-voice">
+              <span class="play" aria-hidden="true"></span>
+              <span class="wave" aria-hidden="true"></span>
+              <span class="bubble-meta">Voice note · 0:32</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-head">Is it feasible?</h3>
+    <div class="table-wrap">
+      <table class="stack-table">
+        <caption class="sr-only">Feasibility of IklimKita by cost item</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">Cost</th><th scope="col">Why it is realistic</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Hosting</th><td data-label="Cost" class="tnum">RM0</td><td data-label="Why it is realistic">GitHub Pages hosts public repositories for free.</td></tr>
+          <tr><th scope="row">Web address</th><td data-label="Cost" class="tnum">RM0</td><td data-label="Why it is realistic">We use the free github.io address.</td></tr>
+          <tr><th scope="row">Tools</th><td data-label="Cost" class="tnum">RM0</td><td data-label="Why it is realistic">Plain HTML, CSS and a little JavaScript. No build step, no paid plugins.</td></tr>
+          <tr><th scope="row">Content</th><td data-label="Cost" class="tnum">RM0</td><td data-label="Why it is realistic">Public data from DOSM, MetMalaysia, JPS, WMO and UNICEF.</td></tr>
+          <tr><th scope="row">Sharing</th><td data-label="Cost" class="tnum">RM0</td><td data-label="Why it is realistic">WhatsApp, Instagram and student groups are free to use.</td></tr>
+          <tr><th scope="row">QR posters</th><td data-label="Cost"><span class="todo">TODO</span></td><td data-label="Why it is realistic">Small print run on campus. Quote not yet collected.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-head">Honest limits</h3>
+    <ul class="limits">
+      <li><strong>Not an official service.</strong> IklimKita restates MetMalaysia and JPS warnings. It must never replace them, so every alert links to the original.</li>
+      <li><strong>Speed of updates.</strong> A restated alert can lag behind the official one. A live feed needs data access from MetMalaysia and JPS, which we do not have.</li>
+      <li><strong>Translation quality.</strong> Our Chinese and Tamil text is a draft. Safety wording needs review by native speakers before real use.</li>
+      <li><strong>No connection, no help.</strong> Families with no internet at all still depend on a relative to pass the message on.</li>
+      <li><strong>Self-reported habits.</strong> The Campus Challenge trusts students to tick honestly. We cannot measure real energy or plastic savings yet.</li>
+      <li><strong>Research depth.</strong> Our audience work uses secondary data and team discussion. We have not run user interviews or usability tests.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Stage 7 -->
+<section id="stage-7" class="section stage" aria-labelledby="stage-7-title">
+  <div class="wrap">
+    <header class="stage-head">
+      <p class="stage-num" aria-hidden="true">07</p>
+      <div>
+        <p class="kicker">Stage 7 of 8 <span class="gauge" aria-hidden="true"></span></p>
+        <h2 id="stage-7-title">Digital presence planning</h2>
+        <p class="stage-summary">This website is the plan in action: fast on weak signals, low data, no login and no ads.</p>
+      </div>
+    </header>
+
+    <h3 class="sub-head">Platform choice</h3>
+    <div class="table-wrap">
+      <table class="stack-table">
+        <caption class="sr-only">Website builders compared with a static site on GitHub Pages</caption>
+        <thead><tr><th scope="col">Option</th><th scope="col">Strengths</th><th scope="col">Weak points for our audience</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Website builders (Wix, Shorthand)</th><td data-label="Strengths">Drag-and-drop editing, quick visual layouts</td><td data-label="Weak points for our audience">Platform scripts and branding we cannot fully control, and heavier pages on weak signals</td></tr>
+          <tr class="row-chosen"><th scope="row">Static HTML and CSS on GitHub Pages <span class="tag tag-teal">Chosen</span></th><td data-label="Strengths">Free, no ads, no login, small pages, full control of accessibility, version history in Git</td><td data-label="Weak points for our audience">Needs basic HTML and CSS skills to edit</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="byline byline-block">Platform notes by Adam Bin Anwar, Ahmad Hazim and Alsaiad Nabil</p>
+
+    <div class="grid grid-split top-gap">
+      <figure class="card">
+        <figcaption><h3>Sitemap</h3><p>One page, so every stage is one scroll or one tap away.</p></figcaption>
+        <ul class="tree" aria-label="Sitemap of this website">
+          <li><a href="#top">Home: IklimKita overview</a>
+            <ul>
+              <li><a href="#stages">Report map</a></li>
+              <li>Stages 1 to 8
+                <ul>
+                  <li><a href="#stage-1">Issue</a>, <a href="#stage-2">Problem</a>, <a href="#stage-3">Inclusion</a>, <a href="#stage-4">Findings</a></li>
+                  <li><a href="#stage-5">Audience</a>, <a href="#stage-6">Solution and mockups</a></li>
+                  <li><a href="#stage-7">Digital presence</a>, <a href="#stage-8">Final direction</a></li>
+                </ul>
+              </li>
+              <li><a href="#team">Team and declaration</a></li>
+              <li><a href="#references">References</a></li>
+            </ul>
+          </li>
+        </ul>
+      </figure>
+      <article class="card">
+        <h3>Design decisions</h3>
+        <ul>
+          <li><strong>Colour:</strong> deep teal for trust and water, amber for alerts and actions. Both themes pass 4.5:1 contrast.</li>
+          <li><strong>Type:</strong> system fonts, so the page downloads no font files.</li>
+          <li><strong>Layout:</strong> mobile first, short blocks, one idea per card.</li>
+          <li><strong>Themes:</strong> light and dark, chosen from your device setting or the toggle.</li>
+          <li><strong>Trust:</strong> every figure links to its source. No tracking, no cookies, no ads.</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="sub-head">Distribution channels</h3>
+    <div class="table-wrap">
+      <table class="stack-table">
+        <caption class="sr-only">Distribution channels, who each reaches and what we share</caption>
+        <thead><tr><th scope="col">Channel</th><th scope="col">Who it reaches</th><th scope="col">What we share</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Campus QR codes</th><td data-label="Who it reaches">Students at bus stops, cafeterias and hostels</td><td data-label="What we share">Posters that open the 60-second explainers and the Challenge</td></tr>
+          <tr><th scope="row">WhatsApp sharing</th><td data-label="Who it reaches">Families like Encik Rahman</td><td data-label="What we share">Translated alert text, voice-note summaries and the report link</td></tr>
+          <tr><th scope="row">Instagram posts and stories</th><td data-label="Who it reaches">Students aged 18 to 25, like Aina</td><td data-label="What we share">Captioned explainers and Challenge streak stories</td></tr>
+          <tr><th scope="row">University student groups</th><td data-label="Who it reaches">Clubs and class chat groups</td><td data-label="What we share">Challenge sign-ups and alert reminders</td></tr>
+          <tr><th scope="row">Campus environmental activities</th><td data-label="Who it reaches">Students at events and booths</td><td data-label="What we share">Challenge launch and QR stands</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="byline byline-block">Channels from the whiteboard note by Ahmad Hazim</p>
+
+    <div class="grid grid-2 top-gap">
+      <article class="note">
+        <h3>Objectives</h3>
+        <ol>
+          <li>Make climate information accessible.</li>
+          <li>Reach students with limited internet.</li>
+          <li>Improve climate risk awareness.</li>
+          <li>Encourage community participation.</li>
+          <li>Promote sustainable lifestyles.</li>
+        </ol>
+        <p class="byline">Whiteboard note by Ahmad Hazim</p>
+      </article>
+      <article class="note">
+        <h3>Website content plan</h3>
+        <ul>
+          <li>60-second local climate explainers</li>
+          <li>MetMalaysia and JPS alert translator</li>
+          <li>Malay, English, Chinese and Tamil</li>
+          <li>30-day Campus Challenge</li>
+          <li>1-tap family sharing</li>
+        </ul>
+        <p class="byline">Whiteboard note by Ahmad Hazim</p>
+      </article>
+    </div>
+
+    <article class="a11y-note" aria-labelledby="a11y-title">
+      <h3 id="a11y-title">Accessibility note</h3>
+      <div class="grid grid-2">
+        <div>
+          <h4>What this site does</h4>
+          <ul>
+            <li>Body text is 16px or larger, with 1.6 line height.</li>
+            <li>Text contrast is at least 4.5:1 in light and dark themes.</li>
+            <li>Real headings in order, landmarks, and a skip link.</li>
+            <li>Every control works with a keyboard and shows a visible focus ring.</li>
+            <li>Touch targets are at least 44 by 44 pixels.</li>
+            <li>Charts have a text description and a data table.</li>
+            <li>Translated text carries its language code, so screen readers use the right voice.</li>
+            <li>Motion stops when your device asks for reduced motion.</li>
+            <li>Colour is never the only signal. Labels and text carry the meaning.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>What we still need to do</h4>
+          <ul>
+            <li>Test with screen reader users and older parents.</li>
+            <li>Add captions and transcripts when we record the video explainers.</li>
+            <li>Get native-speaker review of the Chinese and Tamil text.</li>
+            <li>Translate the full report, not only the alert mockup.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Stage 8 -->
+<section id="stage-8" class="section section-alt stage" aria-labelledby="stage-8-title">
+  <div class="wrap">
+    <header class="stage-head">
+      <p class="stage-num" aria-hidden="true">08</p>
+      <div>
+        <p class="kicker">Stage 8 of 8 <span class="gauge" aria-hidden="true"></span></p>
+        <h2 id="stage-8-title">Final direction</h2>
+        <p class="stage-summary">Our plan in four lines, and the Whiteboard where it started.</p>
+      </div>
+    </header>
+
+    <div class="final">
+      <dl class="final-list">
+        <div><dt>Title</dt><dd><strong>IklimKita</strong>: Know your climate risk. Act together.</dd></div>
+        <div><dt>Problem</dt><dd>Students and rural families lack plain, local guidance that links climate change to everyday flood and heat risks.</dd></div>
+        <div><dt>Audience</dt><dd>MMU students aged 18 to 25, and their families in flood-prone or rural areas.</dd></div>
+        <div><dt>Solution</dt><dd>A lightweight static web report and app mockups: 60-second explainers, a 4-language alert translator, a 30-day Campus Challenge and 1-tap WhatsApp family sharing.</dd></div>
+      </dl>
+      <div class="final-side">
+        <h3>Expected outcomes</h3>
+        <ul>
+          <li>Better understanding of local climate risks</li>
+          <li>More awareness of official weather and flood alerts</li>
+          <li>More participation in sustainable activities</li>
+          <li>Better communication between students and families</li>
+        </ul>
+        <p class="byline">Final direction notes by Adam Bin Anwar and Ahmad Hazim</p>
+      </div>
+    </div>
+
+    <h3 class="sub-head">Our Microsoft Whiteboard</h3>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://mmuedumy-my.sharepoint.com/:wb:/g/personal/ahmad_hazim_khayr_student_mmu_edu_my/IQBW_91fifo8RpQz5lOIe2G0AaKeMPW3x_BXAtrAPHp-_mo?e=0iM1XU" target="_blank" rel="noopener">Open the Whiteboard</a>
+    </div>
+    <p class="hint">Opens Microsoft Whiteboard in a new tab. You may need to sign in with an MMU account.</p>
+
+    <figure class="board">
+      <a href="screenshots/wb-full.png" class="board-link">
+        <picture>
+          <source srcset="screenshots/wb-full.webp" type="image/webp">
+          <img src="screenshots/wb-full.png" width="1742" height="1045" loading="lazy" decoding="async" alt="Full Microsoft Whiteboard for Group 4, titled Project Planning: Climate Change Awareness, with eight framed stages of colour-coded sticky notes from issue selection to final direction.">
+        </picture>
+      </a>
+      <figcaption>The full board, captured 18/12/2026. Select the image to open it at full size.</figcaption>
+    </figure>
+
+    <h4 class="sub-head-small">Close-up screenshots by stage</h4>
+    <ul class="shots">
+      <li><span class="shot-label">Stage 1</span><span class="todo">TODO</span><code>screenshots/wb-stage-1.png</code></li>
+      <li><span class="shot-label">Stage 2</span><span class="todo">TODO</span><code>screenshots/wb-stage-2.png</code></li>
+      <li><span class="shot-label">Stage 3</span><span class="todo">TODO</span><code>screenshots/wb-stage-3.png</code></li>
+      <li><span class="shot-label">Stage 4</span><span class="todo">TODO</span><code>screenshots/wb-stage-4.png</code></li>
+      <li><span class="shot-label">Stage 5</span><span class="todo">TODO</span><code>screenshots/wb-stage-5.png</code></li>
+      <li><span class="shot-label">Stage 6</span><span class="todo">TODO</span><code>screenshots/wb-stage-6.png</code></li>
+      <li><span class="shot-label">Stage 7</span><span class="todo">TODO</span><code>screenshots/wb-stage-7.png</code></li>
+      <li><span class="shot-label">Stage 8</span><span class="todo">TODO</span><code>screenshots/wb-stage-8.png</code></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Team -->
+<section id="team" class="section" aria-labelledby="team-title">
+  <div class="wrap">
+    <p class="kicker">Group 4 · 6 members</p>
+    <h2 id="team-title">Team members and individual declaration</h2>
+    <p class="section-intro">Each member writes their own contribution of 100 to 150 words. Items marked TODO are still to be added.</p>
+
+    <div class="team">
+      <article class="member" aria-labelledby="m1-name">
+        <div class="member-head">
+          <div class="photo-slot" role="img" aria-label="Photo placeholder for Adam Bin Anwar"><span class="initials" aria-hidden="true">AA</span><span class="todo">TODO: m1.jpg</span></div>
+        <div class="member-id">
+          <p class="member-num">M1 · Group leader</p>
+          <h3 id="m1-name">Adam Bin Anwar</h3>
+          <dl class="facts">
+            <div><dt>Student ID</dt><dd class="id">263UC245L4</dd></div>
+            <div><dt>Role</dt><dd>Group Leader and Website Lead</dd></div>
+          </dl>
+          </div>
+        </div>
+          <h4>Assigned tasks</h4>
+          <ul>
+            <li>Whiteboard notes across Stages 1 to 8</li>
+            <li>GitHub repository and GitHub Pages website</li>
+            <li>Final direction section</li>
+            <li>Report Canvas compilation and submission</li>
+          </ul>
+          <h4>Individual contribution</h4>
+          <p class="todo-block"><span class="todo">TODO</span> 100 to 150 words, written by Adam.</p>
+      </article>
+
+      <article class="member" aria-labelledby="m2-name">
+        <div class="member-head">
+          <div class="photo-slot" role="img" aria-label="Photo placeholder for Ahmad Hazim Khayr Bin Khairul Anuar"><span class="initials" aria-hidden="true">AH</span><span class="todo">TODO: m2.jpg</span></div>
+        <div class="member-id">
+          <p class="member-num">M2</p>
+          <h3 id="m2-name">Ahmad Hazim Khayr Bin Khairul Anuar</h3>
+          <dl class="facts">
+            <div><dt>Student ID</dt><dd><span class="todo">TODO</span></dd></div>
+            <div><dt>Role</dt><dd>Inclusion Analyst</dd></div>
+          </dl>
+          </div>
+        </div>
+          <h4>Assigned tasks</h4>
+          <ul>
+            <li>Created the Microsoft Whiteboard</li>
+            <li>Led Stages 1, 2, 3, 7 and 8 on the Whiteboard</li>
+          </ul>
+          <h4>Individual contribution</h4>
+          <p class="todo-block"><span class="todo">TODO</span> 100 to 150 words, written by Ahmad Hazim.</p>
+      </article>
+
+      <article class="member" aria-labelledby="m3-name">
+        <div class="member-head">
+          <div class="photo-slot" role="img" aria-label="Photo placeholder for Banawair Rian Salem Ahmed"><span class="initials" aria-hidden="true">BR</span><span class="todo">TODO: m3.jpg</span></div>
+        <div class="member-id">
+          <p class="member-num">M3</p>
+          <h3 id="m3-name">Banawair Rian Salem Ahmed</h3>
+          <dl class="facts">
+            <div><dt>Student ID</dt><dd><span class="todo">TODO</span></dd></div>
+            <div><dt>Role</dt><dd>Technology Solution</dd></div>
+          </dl>
+          </div>
+        </div>
+          <h4>Assigned tasks</h4>
+          <ul>
+            <li>Whiteboard Stage 1 notes</li>
+            <li>Stage 6 technology ideas and proposals</li>
+          </ul>
+          <h4>Individual contribution</h4>
+          <p class="todo-block"><span class="todo">TODO</span> 100 to 150 words, written by Banawair.</p>
+      </article>
+
+      <article class="member" aria-labelledby="m4-name">
+        <div class="member-head">
+          <div class="photo-slot" role="img" aria-label="Photo placeholder for Alsaiad Nabil"><span class="initials" aria-hidden="true">AN</span><span class="todo">TODO: m4.jpg</span></div>
+        <div class="member-id">
+          <p class="member-num">M4</p>
+          <h3 id="m4-name">Alsaiad Nabil</h3>
+          <dl class="facts">
+            <div><dt>Student ID</dt><dd class="id">1221301330</dd></div>
+            <div><dt>Role</dt><dd><span class="todo">TODO</span> Confirm final role</dd></div>
+          </dl>
+          </div>
+        </div>
+          <h4>Assigned tasks</h4>
+          <ul>
+            <li>Whiteboard Stages 4, 7 and 8</li>
+            <li>Initial climate awareness kit and research bank</li>
+          </ul>
+          <h4>Individual contribution</h4>
+          <p class="todo-block"><span class="todo">TODO</span> 100 to 150 words, written by Nabil.</p>
+      </article>
+
+      <article class="member" aria-labelledby="m5-name">
+        <div class="member-head">
+          <div class="photo-slot" role="img" aria-label="Photo placeholder for Ryan Adri Bin Anuar"><span class="initials" aria-hidden="true">RA</span><span class="todo">TODO: m5.jpg</span></div>
+        <div class="member-id">
+          <p class="member-num">M5</p>
+          <h3 id="m5-name">Ryan Adri Bin Anuar</h3>
+          <dl class="facts">
+            <div><dt>Student ID</dt><dd><span class="todo">TODO</span></dd></div>
+            <div><dt>Role</dt><dd><span class="todo">TODO</span> Confirm final role</dd></div>
+          </dl>
+          </div>
+        </div>
+          <h4>Assigned tasks</h4>
+          <ul>
+            <li>Whiteboard Stage 5: target audience</li>
+            <li>Shared the Report Canvas document</li>
+          </ul>
+          <h4>Individual contribution</h4>
+          <p class="todo-block"><span class="todo">TODO</span> 100 to 150 words, written by Ryan.</p>
+      </article>
+
+      <article class="member" aria-labelledby="m6-name">
+        <div class="member-head">
+          <div class="photo-slot" role="img" aria-label="Photo placeholder for Ahmed Wisam Eldien Mohamed Elfatih Abdelkarim"><span class="initials" aria-hidden="true">AW</span><span class="todo">TODO: m6.jpg</span></div>
+        <div class="member-id">
+          <p class="member-num">M6</p>
+          <h3 id="m6-name">Ahmed Wisam Eldien Mohamed Elfatih Abdelkarim</h3>
+          <dl class="facts">
+            <div><dt>Student ID</dt><dd><span class="todo">TODO</span></dd></div>
+            <div><dt>Role</dt><dd><span class="todo">TODO</span> Confirm final role</dd></div>
+          </dl>
+          </div>
+        </div>
+          <h4>Assigned tasks</h4>
+          <ul>
+            <li>Whiteboard Stages 3 and 4</li>
+          </ul>
+          <h4>Individual contribution</h4>
+          <p class="todo-block"><span class="todo">TODO</span> 100 to 150 words, written by Ahmed Wisam.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- References -->
+<section id="references" class="section section-alt" aria-labelledby="references-title">
+  <div class="wrap">
+    <p class="kicker">APA 7th edition</p>
+    <h2 id="references-title">References</h2>
+    <ol class="refs">
+      <li id="ref-dosm-2022">Department of Statistics Malaysia. (2022, January 28). <cite>Special report on impact of floods in Malaysia 2021</cite>. <a href="https://www.dosm.gov.my/portal-main/release-content/special-report-on-impact-of-floods-in-malaysia-2021">https://www.dosm.gov.my/portal-main/release-content/special-report-on-impact-of-floods-in-malaysia-2021</a></li>
+      <li id="ref-dosm-2025">Department of Statistics Malaysia. (2025). <cite>Compendium of environment statistics, Malaysia 2025</cite>. <a href="https://www.dosm.gov.my/portal-main/release-content/compendium-of-environment-statistics-malaysia-2024">https://www.dosm.gov.my/portal-main/release-content/compendium-of-environment-statistics-malaysia-2024</a></li>
+      <li id="ref-dosm-2026a">Department of Statistics Malaysia. (2026a, April 23). <cite>ICT use and access by individuals and households survey report, 2025</cite>. <a href="https://www.dosm.gov.my/uploads/release-content/file_20260422152209.pdf">https://www.dosm.gov.my/uploads/release-content/file_20260422152209.pdf</a></li>
+      <li id="ref-dosm-2026b">Department of Statistics Malaysia. (2026b, April 15). <cite>Special report on impact of floods in Malaysia 2025</cite>. <a href="https://www.dosm.gov.my/portal-main/release-content/special-report-on-impact-of-floods-in-malaysia2025">https://www.dosm.gov.my/portal-main/release-content/special-report-on-impact-of-floods-in-malaysia2025</a></li>
+      <li id="ref-ipcc">Intergovernmental Panel on Climate Change. (2023). Summary for policymakers. In Core Writing Team, H. Lee, &amp; J. Romero (Eds.), <cite>Climate change 2023: Synthesis report. Contribution of Working Groups I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change</cite> (pp. 1–34). IPCC. <a href="https://doi.org/10.59327/IPCC/AR6-9789291691647.001">https://doi.org/10.59327/IPCC/AR6-9789291691647.001</a></li>
+      <li id="ref-jdn-app">Jabatan Digital Negara. (n.d.). <cite>MyPublicInfoBanjir</cite> [Mobile app]. App Store. <a href="https://apps.apple.com/my/app/mypublicinfobanjir/id1532699572">https://apps.apple.com/my/app/mypublicinfobanjir/id1532699572</a></li>
+      <li id="ref-met-app">Jabatan Meteorologi Malaysia. (n.d.). <cite>myCuaca</cite> [Mobile app]. App Store. <a href="https://apps.apple.com/my/app/mycuaca/id955289490">https://apps.apple.com/my/app/mycuaca/id955289490</a></li>
+      <li id="ref-unicef">UNICEF Malaysia. (2026, July 28). <cite>Climate change is already disrupting young people's lives in Malaysia, new UNICEF survey finds</cite>. <a href="https://www.unicef.org/malaysia/press-releases/climate-change-already-disrupting-young-peoples-lives-malaysia-new-unicef-survey">https://www.unicef.org/malaysia/press-releases/climate-change-already-disrupting-young-peoples-lives-malaysia-new-unicef-survey</a></li>
+      <li id="ref-un-sdg">United Nations Department of Economic and Social Affairs. (n.d.). <cite>Goal 13: Take urgent action to combat climate change and its impacts</cite>. Retrieved December 18, 2026, from <a href="https://sdgs.un.org/goals/goal13">https://sdgs.un.org/goals/goal13</a></li>
+      <li id="ref-undp">United Nations Development Programme. (n.d.). <cite>Malaysia</cite>. Climate Promise. Retrieved December 16, 2026, from <a href="https://climatepromise.undp.org/what-we-do/where-we-work/malaysia">https://climatepromise.undp.org/what-we-do/where-we-work/malaysia</a></li>
+      <li id="ref-wmo">World Meteorological Organization. (2026, January 14). <cite>WMO confirms 2025 was one of warmest years on record</cite>. <a href="https://wmo.int/media/press-release/wmo-confirms-2025-was-one-of-warmest-years-record">https://wmo.int/media/press-release/wmo-confirms-2025-was-one-of-warmest-years-record</a></li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-legal"><strong>LDCW6123 | Group 4 | Student project. Not an official service.</strong></p>
+    <p>For official warnings, use <a href="https://www.met.gov.my/" target="_blank" rel="noopener">MetMalaysia</a> and <a href="https://publicinfobanjir.water.gov.my/" target="_blank" rel="noopener">JPS Public Infobanjir</a>.</p>
+    <p class="footer-meta">Updated 18/12/2026 · © 2026 Group 4 · <a href="#top">Back to top</a></p>
+  </div>
+</footer>
+</body>
+</html>
